@@ -73,3 +73,4 @@ export default defineConfig([
   },
 ])
 ```
+# ts.3-vocabluary-types
